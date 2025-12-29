@@ -1,0 +1,7 @@
+{
+  "name": "Kacchi King - Royal Biriyani Management",
+  "description": "A comprehensive order management system for a premium Kacchi and Biriyani shop, featuring real-time tracking, automated invoicing, and an elegant e-commerce experience.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
